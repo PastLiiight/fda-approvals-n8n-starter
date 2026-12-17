@@ -1,0 +1,192 @@
+{
+  "name": "Past Light — FDA 510(k), PMA & Drugs@FDA Approvals Daily Alert",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "daysInterval": 1,
+              "triggerAtHour": 9,
+              "triggerAtMinute": 15
+            }
+          ]
+        }
+      },
+      "id": "pl-fda-schedule",
+      "name": "Daily FDA Approval Check",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/zhengheee~fda-approvals-clearances-diff/run-sync-get-dataset-items",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $env.APIFY_API_TOKEN }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"pathways\": [\"510K\", \"PMA\", \"DRUGS_FDA\"],\n  \"keywords\": \"\",\n  \"applicant\": \"\",\n  \"specialties\": [],\n  \"onlyOriginalApprovals\": false,\n  \"daysBack\": 14,\n  \"maxItems\": 45\n}",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "id": "pl-fda-apify",
+      "name": "Run Apify FDA Approvals Diff",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        480,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "priority-is-high",
+              "leftValue": "={{ $json.priority }}",
+              "rightValue": "HIGH",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "pl-fda-if",
+      "name": "High Priority FDA Approval?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        740,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "const r = $json;\nconst flags = Array.isArray(r.signal_flags) ? r.signal_flags.join(', ') : '';\nconst rd = r.review_days != null ? `${r.review_days} days` : 'n/a';\nconst lines = [\n  `[FDA ${r.pathway || 'APPROVAL'} | ${r.priority || 'HIGH'}] ${r.product_name || r.application_number}`,\n  `Application: ${r.application_number || ''}${r.submission_id ? ` (${r.submission_id})` : ''} | Decision: ${r.decision_date || ''} (${r.decision_status || 'Approved'})`,\n  `Sponsor / Applicant: ${r.applicant_sponsor || 'n/a'}${r.contact_name ? ` | Contact: ${r.contact_name}` : ''}`,\n  `Specialty / Class: ${r.specialty_or_class || 'n/a'} | Track: ${r.review_track || 'n/a'} | Review Cycle: ${rd}`,\n  `Signals: ${flags || 'HIGH'}`,\n  `SHA-256: ${r.snapshot_sha256 || ''}`,\n  `FDA Record: ${r.official_url || ''}${r.letter_pdf_url ? ` | Letter PDF: ${r.letter_pdf_url}` : ''}`\n];\nreturn {\n  json: {\n    record_id: r.record_id,\n    pathway: r.pathway,\n    application_number: r.application_number,\n    submission_id: r.submission_id,\n    priority: r.priority,\n    signal_flags: r.signal_flags || [],\n    product_name: r.product_name,\n    applicant_sponsor: r.applicant_sponsor,\n    specialty_or_class: r.specialty_or_class,\n    decision_date: r.decision_date,\n    review_days: r.review_days,\n    snapshot_sha256: r.snapshot_sha256,\n    official_url: r.official_url,\n    letter_pdf_url: r.letter_pdf_url,\n    alert_text: lines.join('\\n')\n  }\n};"
+      },
+      "id": "pl-fda-format",
+      "name": "Format FDA Approval Alert",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        980,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.ALERT_WEBHOOK_URL }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ text: $json.alert_text, record_id: $json.record_id, pathway: $json.pathway, application_number: $json.application_number, priority: $json.priority, signal_flags: $json.signal_flags, product_name: $json.product_name, applicant_sponsor: $json.applicant_sponsor, specialty_or_class: $json.specialty_or_class, decision_date: $json.decision_date, review_days: $json.review_days, snapshot_sha256: $json.snapshot_sha256, official_url: $json.official_url, letter_pdf_url: $json.letter_pdf_url }) }}",
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "id": "pl-fda-webhook",
+      "name": "Push Slack / Webhook Alert",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1220,
+        240
+      ]
+    }
+  ],
+  "connections": {
+    "Daily FDA Approval Check": {
+      "main": [
+        [
+          {
+            "node": "Run Apify FDA Approvals Diff",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run Apify FDA Approvals Diff": {
+      "main": [
+        [
+          {
+            "node": "High Priority FDA Approval?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "High Priority FDA Approval?": {
+      "main": [
+        [
+          {
+            "node": "Format FDA Approval Alert",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    },
+    "Format FDA Approval Alert": {
+      "main": [
+        [
+          {
+            "node": "Push Slack / Webhook Alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "1",
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

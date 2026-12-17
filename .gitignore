@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+*.tmp
+FDA_APPROVALS_BRIEF.md
