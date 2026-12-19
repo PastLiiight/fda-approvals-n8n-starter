@@ -2,9 +2,9 @@
 
 Auto-updated daily snapshot of recent US **FDA 510(k) medical device clearances**, **Class III PMA approvals**, and **Drugs@FDA NDA/BLA/ANDA approvals** directly from official **openFDA REST APIs**.
 
-- **Updated (UTC):** `2026-12-18T07:55:55Z`
+- **Updated (UTC):** `2026-12-19T07:56:05Z`
 - **Lookback Window:** Last `60` days across `510K`, `PMA`, and `DRUGS_FDA`
-- **Tracked Decisions:** `30` (`10` 510(k) | `10` PMA | `10` Drugs@FDA | `14` HIGH priority)
+- **Tracked Decisions:** `30` (`10` 510(k) | `10` PMA | `10` Drugs@FDA | `13` HIGH priority)
 - **Avg. Device Review Cycle:** `106 days`
 - **Hosted Apify Actor (128 MB, Pay-Per-Result, n8n/MCP ready):** [apify.com/zhengheee/fda-approvals-clearances-diff](https://apify.com/zhengheee/fda-approvals-clearances-diff)
 - **Custom MedTech & Pharma Regulatory Watchlists:** [pastlight.dev](https://pastlight.dev/)
@@ -13,16 +13,16 @@ Auto-updated daily snapshot of recent US **FDA 510(k) medical device clearances*
 
 | Decision Date | Pathway | Priority | App # | Product / Device | Applicant / Sponsor | Specialty / Class | Review Days | Signals | SHA-256 | FDA |
 | --- | --- | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| 2026-12-14 | `DRUGS_FDA` | **HIGH** | `BLA761479` | BLA761479 | NOVARTIS PHARMS CORP | -- | -- | `NOVEL_ORIG_APPROVAL, NEW_MOLECULAR_ENTITY` | `82b1c0c68a44` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479) |
-| 2026-12-14 | `DRUGS_FDA` | **HIGH** | `BLA761328` | BEYFORTUS | ASTRAZENECA AB | Respiratory Syncytial Virus Anti-F Protein Monoclonal Antibody [EPC] | -- | `SUPPLEMENTAL_APPROVAL, AI_OR_INNOVATION` | `c874eddfa800` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761328) |
-| 2026-12-11 | `DRUGS_FDA` | **MEDIUM** | `NDA216352` | ERZOFRI EXTENDED-RELEASE | LUYE INNOMIND PHARMA | -- | -- | `SUPPLEMENTAL_APPROVAL` | `ba83ed4b7a5e` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216352) |
-| 2026-12-11 | `DRUGS_FDA` | **MEDIUM** | `NDA215211` | OPFOLDA | AMICUS THERAP US | Glucosylceramide Synthase Inhibitor [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `98814110451f` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215211) |
-| 2026-12-11 | `DRUGS_FDA` | **MEDIUM** | `NDA208573` | VENCLEXTA | ABBVIE | BCL-2 Inhibitor [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `373ac2f35fe0` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208573) |
-| 2026-12-11 | `DRUGS_FDA` | **MEDIUM** | `BLA761204` | POMBILITI ATGA | AMICUS THERAP US | -- | -- | `SUPPLEMENTAL_APPROVAL` | `90965ffb9ada` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761204) |
-| 2026-12-11 | `DRUGS_FDA` | **LOW** | `NDA220934` | FOUNDAYO | ELI LILLY AND CO | -- | -- | `SUPPLEMENTAL_APPROVAL` | `5f570a4f26cb` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220934) |
-| 2026-12-11 | `DRUGS_FDA` | **LOW** | `BLA761228` | KIMMTRAK | IMMUNOCORE LTD | Bispecific gp100 Peptide-HLA-directed CD3 T Cell Engager [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `8e6ab96ba708` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761228) |
-| 2026-12-11 | `DRUGS_FDA` | **LOW** | `BLA761212` | ARMLUPEG | LUPIN LTD | Leukocyte Growth Factor [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `fed8e737155d` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761212) |
-| 2026-12-10 | `DRUGS_FDA` | **LOW** | `NDA017464` | SODIUM CHLORIDE | B BRAUN | -- | -- | `SUPPLEMENTAL_APPROVAL` | `078e4fbccfc4` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=017464) |
+| 2026-12-16 | `DRUGS_FDA` | **MEDIUM** | `ANDA204536` | LINEZOLID | AMNEAL PHARMS | -- | -- | `GENERIC_ANDA_APPROVAL, SUPPLEMENTAL_APPROVAL` | `0c0f458a52ad` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204536) |
+| 2026-12-16 | `DRUGS_FDA` | **LOW** | `NDA219685` | WAYRILZ | GENZYME CORP | Kinase Inhibitor [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `405f67324d0b` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219685) |
+| 2026-12-16 | `DRUGS_FDA` | **LOW** | `NDA218466` | VIJOICE | NOVARTIS | -- | -- | `SUPPLEMENTAL_APPROVAL` | `61779daa892c` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218466) |
+| 2026-12-16 | `DRUGS_FDA` | **LOW** | `NDA215039` | VIJOICE | NOVARTIS | -- | -- | `SUPPLEMENTAL_APPROVAL` | `b6d9b8a7b068` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215039) |
+| 2026-12-16 | `DRUGS_FDA` | **LOW** | `BLA761365` | VYLOY | ASTELLAS | Claudin 18.2-directed Cytolytic Antibody [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `39ac86d06311` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761365) |
+| 2026-12-16 | `DRUGS_FDA` | **LOW** | `BLA761154` | ADALIMUMAB | MYLAN PHARMS INC | -- | -- | `SUPPLEMENTAL_APPROVAL` | `92e378603643` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761154) |
+| 2026-12-16 | `DRUGS_FDA` | **LOW** | `BLA021211` | FOLLISTIM AQ | ORGANON USA LLC | Gonadotropin [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `9966729b2a72` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021211) |
+| 2026-12-15 | `DRUGS_FDA` | **HIGH** | `BLA761518` | NYLASPEG | QILU PHARMACEUTICAL CO., LTD. | -- | -- | `NOVEL_ORIG_APPROVAL` | `dbde80eeed1b` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761518) |
+| 2026-12-15 | `DRUGS_FDA` | **MEDIUM** | `ANDA217559` | THIOTEPA | REGCON HOLDINGS | -- | -- | `GENERIC_ANDA_APPROVAL, SUPPLEMENTAL_APPROVAL` | `83f2aa27c422` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217559) |
+| 2026-12-15 | `DRUGS_FDA` | **LOW** | `NDA020380` | DIFFERIN | GALDERMA LABS LP | Retinoid [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `ddf66c664fa8` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020380) |
 | 2026-12-06 | `PMA` | **HIGH** | `P180040` | TRILURON® | Fidia Farmaceutici S.P.A. | Orthopedic | 300d | `CLASS_III_DEVICE, SUPPLEMENTAL_APPROVAL` | `f41489697ecd` | [View](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P180040S006) |
 | 2026-12-05 | `PMA` | **HIGH** | `P040036` | THERMOCOOLSMARTTOUCH®SF Catheter | Biosense Webster, Inc. | Cardiovascular | 32d | `CLASS_III_DEVICE, SUPPLEMENTAL_APPROVAL` | `da97fb270dd1` | [View](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P040036S102) |
 | 2026-12-05 | `PMA` | **HIGH** | `P030031` | THERMOCOOL SMARTTOUCH® Catheter | Biosense Webster, Inc. | Cardiovascular | 32d | `CLASS_III_DEVICE, SUPPLEMENTAL_APPROVAL` | `8edea01774a5` | [View](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030031S147) |
@@ -46,8 +46,7 @@ Auto-updated daily snapshot of recent US **FDA 510(k) medical device clearances*
 
 ## Highlighted High-Priority FDA Decisions (Top 10)
 
-- **[DRUGS_FDA] BLA761479** (`BLA761479`, NOVARTIS PHARMS CORP, `2026-12-14`): BLA761479 ORIG-1 approved (Type 1 - New Molecular Entity) [FDA Record](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479) | [Letter PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761479Orig1s000ltr.pdf)
-- **[DRUGS_FDA] BEYFORTUS** (`BLA761328`, ASTRAZENECA AB, `2026-12-14`): BLA761328 SUPPL-23 approved (Labeling) [FDA Record](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761328) | [Letter PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761328Orig1s023ltr.pdf)
+- **[DRUGS_FDA] NYLASPEG** (`BLA761518`, QILU PHARMACEUTICAL CO., LTD., `2026-12-15`): BLA761518 ORIG-1 approved (UNKNOWN) [FDA Record](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761518) | [Letter PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761518Orig1s000ltr.pdf)
 - **[PMA] TRILURON®** (`P180040`, Fidia Farmaceutici S.P.A., `2026-12-06`): Approval for modification of the manufacturing process for TRILURON to incorporate a change in the source of sodium hyaluronate from rooster comb extraction to bacterial fermentation. [FDA Record](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P180040S006)
 - **[PMA] THERMOCOOLSMARTTOUCH®SF Catheter** (`P040036`, Biosense Webster, Inc., `2026-12-05`): addition of alternate sub-tier suppliers for printed circuit board components [FDA Record](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P040036S102)
 - **[PMA] THERMOCOOL SMARTTOUCH® Catheter** (`P030031`, Biosense Webster, Inc., `2026-12-05`): addition of alternate sub-tier suppliers for printed circuit board components [FDA Record](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030031S147)
@@ -56,6 +55,7 @@ Auto-updated daily snapshot of recent US **FDA 510(k) medical device clearances*
 - **[PMA] PASCAL Precision Transcatheter Valve Repair System; PASCAL Ace with Capture Clarity Valve Repair System** (`P220003`, Edwards Lifesciences, LLC, `2026-12-04`): the addition of a temporary inspection of the PASCAL Introducer [FDA Record](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P220003S035)
 - **[PMA] Surpass Elite Flow Diverter System** (`P170024`, Stryker Neurovascular, `2026-12-04`): approval of the addition of a third Flow Diverting Stent (FDS) manufacturing line for the Surpass Elite Flow Diverter System [FDA Record](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P170024S028)
 - **[PMA] IN.PACT 018 Paclitaxel-Coated Percutaneous Transluminal Angioplasty (PTA) Balloon** (`P140010`, Medtronic, Inc., `2026-12-04`): the addition of semi-synthetic paclitaxel as an alternate active pharmaceutical ingredient [FDA Record](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P140010S107)
+- **[PMA] Inspire V IPG (Model 3150) Test System** (`P130008`, Inspire Medical Systems, `2026-12-04`): Inspire V IPG (Model 3150) Test System Software and Hardware Updates and applicable test system specification updates to increase yield and production throughput [FDA Record](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P130008S141)
 
 ---
 
