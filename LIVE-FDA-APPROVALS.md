@@ -2,7 +2,7 @@
 
 Auto-updated daily snapshot of recent US **FDA 510(k) medical device clearances**, **Class III PMA approvals**, and **Drugs@FDA NDA/BLA/ANDA approvals** directly from official **openFDA REST APIs**.
 
-- **Updated (UTC):** `2026-12-23T07:56:38Z`
+- **Updated (UTC):** `2026-12-24T07:56:24Z`
 - **Lookback Window:** Last `60` days across `510K`, `PMA`, and `DRUGS_FDA`
 - **Tracked Decisions:** `30` (`10` 510(k) | `10` PMA | `10` Drugs@FDA | `12` HIGH priority)
 - **Avg. Device Review Cycle:** `138 days`
@@ -16,13 +16,13 @@ Auto-updated daily snapshot of recent US **FDA 510(k) medical device clearances*
 | 2026-12-18 | `DRUGS_FDA` | **HIGH** | `NDA218328` | NDA218328 | SEASONS BIOTECHNOLOGY (TAIZHOU) CO LTD | -- | -- | `NOVEL_ORIG_APPROVAL` | `1da549f7df1f` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218328) |
 | 2026-12-18 | `DRUGS_FDA` | **LOW** | `NDA218316` | WEGOVY | NOVO | -- | -- | `SUPPLEMENTAL_APPROVAL` | `a24425606581` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218316) |
 | 2026-12-18 | `DRUGS_FDA` | **LOW** | `NDA216540` | ATTRUBY | BRIDGEBIO PHARMA | -- | -- | `SUPPLEMENTAL_APPROVAL` | `3f8a3743fab1` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216540) |
+| 2026-12-18 | `DRUGS_FDA` | **LOW** | `NDA215866` | MOUNJARO | ELI LILLY AND CO | Glucose-dependent Insulinotropic Polypeptide Receptor Agonist [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `0763a79864e6` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215866) |
+| 2026-12-18 | `DRUGS_FDA` | **LOW** | `NDA215830` | LITFULO | PFIZER | -- | -- | `SUPPLEMENTAL_APPROVAL` | `593f73969cd3` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215830) |
 | 2026-12-18 | `DRUGS_FDA` | **LOW** | `NDA215309` | OPZELURA | INCYTE CORP | -- | -- | `SUPPLEMENTAL_APPROVAL` | `c9be9719a120` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215309) |
-| 2026-12-18 | `DRUGS_FDA` | **LOW** | `NDA215256` | WEGOVY | NOVO | -- | -- | `SUPPLEMENTAL_APPROVAL` | `140eb66ba8c3` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215256) |
+| 2026-12-18 | `DRUGS_FDA` | **LOW** | `NDA214998` | CAMZYOS | BRISTOL | Cardiac Myosin Inhibitor [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `2fb5317ad2b2` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214998) |
 | 2026-12-18 | `DRUGS_FDA` | **LOW** | `NDA214958` | SOTYKTU | BRISTOL | Tyrosine Kinase 2 Inhibitor [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `3e95c58426c8` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214958) |
-| 2026-12-18 | `DRUGS_FDA` | **LOW** | `NDA022341` | LIRAGLUTIDE | NOVO NORDISK INC | GLP-1 Receptor Agonist [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `d8837468071d` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022341) |
 | 2026-12-18 | `DRUGS_FDA` | **LOW** | `BLA761457` | OZILTUS | AMNEAL PHARMS LLC | RANK Ligand Inhibitor [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `17a2cc7ec962` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761457) |
 | 2026-12-18 | `DRUGS_FDA` | **LOW** | `BLA761456` | BONCRESA | AMNEAL PHARMS LLC | RANK Ligand Inhibitor [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `03c54614bee7` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761456) |
-| 2026-12-18 | `DRUGS_FDA` | **LOW** | `BLA208673` | SOLIQUA 100/33 | SANOFI-AVENTIS US | Insulin Analog [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `cd5f8f7201e4` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208673) |
 | 2026-12-13 | `510K` | **MEDIUM** | `K262796` | NeuroStar Advanced Therapy System (All previously cleared models) | Neuronetics, Inc. | Neurology | 128d | `CLASS_II_510K` | `b3f38d6da682` | [View](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262796) |
 | 2026-12-12 | `510K` | **MEDIUM** | `K263581` | LiteSpot red/blue light acne device (AP24, AP24B) | ONE BEAUTY Technology Co., Ltd. | General, Plastic Surgery | 73d | `CLASS_II_510K` | `fecf738380c9` | [View](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K263581) |
 | 2026-12-12 | `510K` | **MEDIUM** | `K263066` | Single use ureteral access sheath | Shenzhen Besdata Technology Co., Ltd. | Gastroenterology, Urology | 102d | `CLASS_II_510K` | `3f1cd0fad96c` | [View](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K263066) |
