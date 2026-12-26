@@ -2,9 +2,9 @@
 
 Auto-updated daily snapshot of recent US **FDA 510(k) medical device clearances**, **Class III PMA approvals**, and **Drugs@FDA NDA/BLA/ANDA approvals** directly from official **openFDA REST APIs**.
 
-- **Updated (UTC):** `2026-12-25T07:56:23Z`
+- **Updated (UTC):** `2026-12-26T07:55:57Z`
 - **Lookback Window:** Last `60` days across `510K`, `PMA`, and `DRUGS_FDA`
-- **Tracked Decisions:** `30` (`10` 510(k) | `10` PMA | `10` Drugs@FDA | `12` HIGH priority)
+- **Tracked Decisions:** `30` (`10` 510(k) | `10` PMA | `10` Drugs@FDA | `11` HIGH priority)
 - **Avg. Device Review Cycle:** `138 days`
 - **Hosted Apify Actor (128 MB, Pay-Per-Result, n8n/MCP ready):** [apify.com/zhengheee/fda-approvals-clearances-diff](https://apify.com/zhengheee/fda-approvals-clearances-diff)
 - **Custom MedTech & Pharma Regulatory Watchlists:** [pastlight.dev](https://pastlight.dev/)
@@ -13,16 +13,16 @@ Auto-updated daily snapshot of recent US **FDA 510(k) medical device clearances*
 
 | Decision Date | Pathway | Priority | App # | Product / Device | Applicant / Sponsor | Specialty / Class | Review Days | Signals | SHA-256 | FDA |
 | --- | --- | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| 2026-12-18 | `DRUGS_FDA` | **HIGH** | `NDA218328` | NDA218328 | SEASONS BIOTECHNOLOGY (TAIZHOU) CO LTD | -- | -- | `NOVEL_ORIG_APPROVAL` | `1da549f7df1f` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218328) |
-| 2026-12-18 | `DRUGS_FDA` | **LOW** | `NDA218316` | WEGOVY | NOVO | -- | -- | `SUPPLEMENTAL_APPROVAL` | `a24425606581` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218316) |
-| 2026-12-18 | `DRUGS_FDA` | **LOW** | `NDA216540` | ATTRUBY | BRIDGEBIO PHARMA | -- | -- | `SUPPLEMENTAL_APPROVAL` | `3f8a3743fab1` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216540) |
 | 2026-12-18 | `DRUGS_FDA` | **LOW** | `NDA215866` | MOUNJARO | ELI LILLY AND CO | Glucose-dependent Insulinotropic Polypeptide Receptor Agonist [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `0763a79864e6` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215866) |
 | 2026-12-18 | `DRUGS_FDA` | **LOW** | `NDA215830` | LITFULO | PFIZER | -- | -- | `SUPPLEMENTAL_APPROVAL` | `593f73969cd3` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215830) |
-| 2026-12-18 | `DRUGS_FDA` | **LOW** | `NDA215309` | OPZELURA | INCYTE CORP | -- | -- | `SUPPLEMENTAL_APPROVAL` | `c9be9719a120` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215309) |
 | 2026-12-18 | `DRUGS_FDA` | **LOW** | `NDA214998` | CAMZYOS | BRISTOL | Cardiac Myosin Inhibitor [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `2fb5317ad2b2` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214998) |
-| 2026-12-18 | `DRUGS_FDA` | **LOW** | `NDA214958` | SOTYKTU | BRISTOL | Tyrosine Kinase 2 Inhibitor [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `3e95c58426c8` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214958) |
-| 2026-12-18 | `DRUGS_FDA` | **LOW** | `BLA761457` | OZILTUS | AMNEAL PHARMS LLC | RANK Ligand Inhibitor [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `17a2cc7ec962` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761457) |
-| 2026-12-18 | `DRUGS_FDA` | **LOW** | `BLA761456` | BONCRESA | AMNEAL PHARMS LLC | RANK Ligand Inhibitor [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `03c54614bee7` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761456) |
+| 2026-12-18 | `DRUGS_FDA` | **LOW** | `NDA213871` | CIBINQO | PFIZER | Janus Kinase Inhibitor [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `121dee55fe77` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213871) |
+| 2026-12-18 | `DRUGS_FDA` | **LOW** | `NDA209637` | OZEMPIC | NOVO | -- | -- | `SUPPLEMENTAL_APPROVAL` | `aff1f415fe82` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209637) |
+| 2026-12-18 | `DRUGS_FDA` | **LOW** | `NDA206321` | SAXENDA | NOVO | -- | -- | `SUPPLEMENTAL_APPROVAL` | `c5754f4a5fca` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=206321) |
+| 2026-12-18 | `DRUGS_FDA` | **LOW** | `NDA022341` | LIRAGLUTIDE | NOVO NORDISK INC | GLP-1 Receptor Agonist [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `d8837468071d` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022341) |
+| 2026-12-18 | `DRUGS_FDA` | **LOW** | `BLA208673` | SOLIQUA 100/33 | SANOFI-AVENTIS US | Insulin Analog [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `cd5f8f7201e4` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208673) |
+| 2026-12-18 | `DRUGS_FDA` | **LOW** | `BLA208583` | XULTOPHY 100/3.6 | NOVO | Insulin Analog [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `a50567b8197f` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208583) |
+| 2026-12-18 | `DRUGS_FDA` | **LOW** | `BLA125469` | TRULICITY | ELI LILLY AND CO | GLP-1 Receptor Agonist [EPC] | -- | `SUPPLEMENTAL_APPROVAL` | `149134f9b4e9` | [View](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125469) |
 | 2026-12-13 | `510K` | **MEDIUM** | `K262796` | NeuroStar Advanced Therapy System (All previously cleared models) | Neuronetics, Inc. | Neurology | 128d | `CLASS_II_510K` | `b3f38d6da682` | [View](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262796) |
 | 2026-12-12 | `510K` | **MEDIUM** | `K263581` | LiteSpot red/blue light acne device (AP24, AP24B) | ONE BEAUTY Technology Co., Ltd. | General, Plastic Surgery | 73d | `CLASS_II_510K` | `fecf738380c9` | [View](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K263581) |
 | 2026-12-12 | `510K` | **MEDIUM** | `K263066` | Single use ureteral access sheath | Shenzhen Besdata Technology Co., Ltd. | Gastroenterology, Urology | 102d | `CLASS_II_510K` | `3f1cd0fad96c` | [View](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K263066) |
@@ -46,7 +46,6 @@ Auto-updated daily snapshot of recent US **FDA 510(k) medical device clearances*
 
 ## Highlighted High-Priority FDA Decisions (Top 10)
 
-- **[DRUGS_FDA] NDA218328** (`NDA218328`, SEASONS BIOTECHNOLOGY (TAIZHOU) CO LTD, `2026-12-18`): NDA218328 ORIG-1 approved (Type 2 - New Active Ingredient and Type 3 - New Dosage Form) [FDA Record](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218328) | [Letter PDF](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218328Orig1s000TAltr.pdf)
 - **[PMA] LCS® Total Knee System** (`P830055`, Depuy, Inc., `2026-12-11`): removal of two duplicate routine incoming inspection activities performed at the DePuy Suzhou facility at Jiangsu, China, for the LCS® Total Knee System [FDA Record](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P830055S386)
 - **[PMA] Belotero Volume (+) Lidocaine Dermal Filler** (`P250020`, Merz North America, Inc., `2026-12-11`): approval for qualification of an alternative syringe and secondary packaging system (SyringeOne/S1) [FDA Record](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250020S006)
 - **[PMA] MI Cancer Seek** (`P240010`, Caris Life Sciences, `2026-12-11`): Approval to expand the indication for MI Cancer Seek to include a companion diagnostic (CDx) indication for the detection of ALK Fusions in patients with NSCLC who may benefit treatment from ALECEN... [FDA Record](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P240010S006)
@@ -56,6 +55,7 @@ Auto-updated daily snapshot of recent US **FDA 510(k) medical device clearances*
 - **[PMA] XIENCE Skypoint Everolimus Eluting Coronary Stent System (XIENCE Skypoint); XIENCE PROs Everolimus Eluting Coronary Sten** (`P110019`, Abbott Vascular, `2026-12-11`): changes to reserve sampling strategy [FDA Record](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P110019S146)
 - **[PMA] WaveLight EX500 Laser System** (`P020050`, Alcon Laboratories, Inc., `2026-12-11`): a software modification that incorporates a fixed adjustment factor to the cylinder component of the calculated ablation profile to address a systematic cylinder overcorrection observed in clinical... [FDA Record](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P020050S046)
 - **[510K] KATANA Zirconia ONE For IMPLANT** (`K261051`, Kuraray Noritake Dental, Inc., `2026-12-11`): 510(k) Summary (Traditional) [FDA Record](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261051)
+- **[PMA] Edwards EVOQUE Tricuspid Valve Replacement System** (`P230013`, Edwards Lifesciences, LLC, `2026-12-10`): alternate suppliers of solutions used in the manufacturing process of transcatheter and surgical heart valves [FDA Record](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P230013S035)
 
 ---
 
