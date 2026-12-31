@@ -2,7 +2,7 @@
 
 Auto-updated daily snapshot of recent US **FDA 510(k) medical device clearances**, **Class III PMA approvals**, and **Drugs@FDA NDA/BLA/ANDA approvals** directly from official **openFDA REST APIs**.
 
-- **Updated (UTC):** `2026-12-30T07:56:28Z`
+- **Updated (UTC):** `2026-12-31T07:55:51Z`
 - **Lookback Window:** Last `60` days across `510K`, `PMA`, and `DRUGS_FDA`
 - **Tracked Decisions:** `30` (`10` 510(k) | `10` PMA | `10` Drugs@FDA | `11` HIGH priority)
 - **Avg. Device Review Cycle:** `138 days`
